@@ -8,7 +8,7 @@ I had really been thinking about making a project, and I was confused between 2 
 ### V1 Birth:
 The birth of Argus! For V1, it would just be simple animatronic eyes, inspired from a push-rod mechanism, something like this:<br>
 <img width="293" height="263" alt="image" src="https://github.com/user-attachments/assets/1f546085-8577-4a02-b01a-db4efde0a644" /><br>
-The key difference between the mechanics shown in the image and my mechanics, is that the one in the image uses a 6 servo mechanism (Each eye has 3 servo motors, one for X, one for Y, and one for the blink). Compared to my planned 4 servo mechanism (One unified servo motor for both eyes' X-axis, one unified servo motor for both eyes' Y-axis, and one servo motor on each eye for blinking individually), it is much more cost effective and simpler to program. The motors used will be MG90S servo motors. The microcontroller will be an ESP32-S3 DevKitC. For now till V2, it will be controlled via a Bluetooth connection to my phone.
+The key difference between the mechanics shown in the image and my mechanics, is that the one in the image uses a 6-servo mechanism (Each eye has 3 servo motors, one for X, one for Y, and one for the blink). I'll be using a 5-servo mechanism (two independent X-axis servos for each eye, one unified Y-axis servo for both eyes and two independent servos for blinking each eye separately), as humans don't move the Y-axis of their eyes independently, but they do for X-axis when focusing on something close. Therefore, I have planned the mechanism to best match human eye movement. The motors used will be MG90S servo motors. The microcontroller will be an ESP32-S3 DevKitC. For now till V2, it will be controlled via a Bluetooth connection to my phone.
 
 Hardware:
 - ESP32-S3 DevKitC
