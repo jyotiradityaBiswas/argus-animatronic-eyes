@@ -42,6 +42,12 @@ Hardware:
 
 For the full devlog from the beginning till the latest, view [DEVLOGS.md](DEVLOGS.md). These are the latest three devlogs below.
 
+### Printed Prototype 4 [29/12/2026]
+I am back after exams and competitions! So, I printed prototype 4, and, its absolutely perfect. There's room for the camera, the socket fits and it moves like butter! Same problem with the thread as Prototype 3, but that's not a problem as I am going to use heat-set inserts and screws for the original one, not 3D-printed threads. I am really considering to move to a 5-servo mechanism (two independent X-axis servos for each eye, one unified Y-axis servo and two independent blinking servos for each eye.) I am thinking about this as humans can move their eyes independently in X-axis when focusing on something close, which will be useful for V4 when cameras are added. Now I need to work on the blinking mechanism. Wish me luck!
+
+![Prototype 4 CAD](Argus_Media/Prototype_4_CAD.png)<br>
+![Prototype 4 at work](Argus_Media/Prototype_4.jpeg)<br>
+
 ### Printed Prototype 3 [15/11/2026]
 So... Prototype 3 broke when I tried to pop in the eyeball. The snap-fit joint's tolerance is too low for this one. Here's some things that need to be improved in Prototype 4:
 - The thread tolerance is too low, it didn't manage to get all the way in (only about 20% of the thread went in). Maybe this was more of a print issue as the female thread on the stand seems to be printed not very properly inside. In fact, I think i should get rid of the threads.
