@@ -1,6 +1,9 @@
 # Devlogs
 Just to log my progress and any important information for future.
 
+### Printed Prototype 4.1 [29/12/2026]
+Just thought that the socket was too loose, so I made it smaller by 0.2mm. It's perfect now.
+
 ### Printed Prototype 4 [29/12/2026]
 I am back after exams and competitions! So, I printed prototype 4, and, its absolutely perfect. There's room for the camera, the socket fits and it moves like butter! Same problem with the thread as Prototype 3, but that's not a problem as I am going to use heat-set inserts and screws for the original one, not 3D-printed threads. I am really considering to move to a 5-servo mechanism (two independent X-axis servos for each eye, one unified Y-axis servo and two independent blinking servos for each eye.) I am thinking about this as humans can move their eyes independently in X-axis when focusing on something close, which will be useful for V4 when cameras are added. Now I need to work on the blinking mechanism. Wish me luck!
 
