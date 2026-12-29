@@ -5,6 +5,9 @@ I had really been thinking about making a project, and I was confused between 2 
 
 ## Version Mapping
 
+### Current Vesion:
+__Prototype 4.1__
+
 ### V1 Birth:
 The birth of Argus! For V1, it would just be simple animatronic eyes, inspired from a push-rod mechanism, something like this:<br>
 <img width="293" height="263" alt="image" src="https://github.com/user-attachments/assets/1f546085-8577-4a02-b01a-db4efde0a644" /><br>
@@ -42,6 +45,9 @@ Hardware:
 
 For the full devlog from the beginning till the latest, view [DEVLOGS.md](DEVLOGS.md). These are the latest three devlogs below.
 
+### Printed Prototype 4.1 [29/12/2026]
+Just thought that the socket was too loose, so I made it smaller by 0.2mm. It's perfect now.
+
 ### Printed Prototype 4 [29/12/2026]
 I am back after exams and competitions! So, I printed prototype 4, and, its absolutely perfect. There's room for the camera, the socket fits and it moves like butter! Same problem with the thread as Prototype 3, but that's not a problem as I am going to use heat-set inserts and screws for the original one, not 3D-printed threads. I am really considering to move to a 5-servo mechanism (two independent X-axis servos for each eye, one unified Y-axis servo and two independent blinking servos for each eye.) I am thinking about this as humans can move their eyes independently in X-axis when focusing on something close, which will be useful for V4 when cameras are added. Now I need to work on the blinking mechanism. Wish me luck!
 
@@ -77,17 +83,3 @@ I designed the joint on my software just after that, here are the improvements I
 ![Prototype 3's design](Argus_Media/Prototype_3_CAD.png)<br>
 
 Hopefully this prints with no problems tomorrow!
-
-### Prototype 2 [13/11/2026]
-Prototype 2 is successful! The eyeball moves smoothly without a single problem today. The stand tips over, but that's not the main focus for now.<br>
-https://github.com/user-attachments/assets/7eef68d1-a876-4764-abf5-16e7ef737c19 <br>
-
-Improvements noticed:
-- The eyeball is now 35mm compared to prototype 1's 25mm eyeball, and the ball and socket joint is now bigger too.
-- The stand is bigger as well, but it doesn't seem to fix the tipping over problem either.
-- Improved the push hooks' grip area.
-- The socket is now cut at a higher angle, which makes it truly snap-fit and allows the socket to hold the ball properly.
-- Reduced the number of expanding slots from 16 to 4, and they're bigger as well now.
-
-Sanded down the ball to 600 grit and added a few drops of silicon-based oil on it for even more smoothness.<br>
-![Prototype 2's design](Argus_Media/Prototype_2_CAD.png)
